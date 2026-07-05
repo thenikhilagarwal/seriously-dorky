@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seriously Dorky - Premium Matte Stickers</title>
+    <meta name="description"
+        content="Seriously Dorky offers high-quality, quirky laminated matte vinyl stickers for serious and dorky people.">
+
+    <!-- Google Fonts: Fraunces (Retro Serif) & Plus Jakarta Sans (Modern UI Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Damion&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Link: Linked to the compiled output.css -->
+    <link rel="stylesheet" href="assets/css/output.css">
+</head>
+
+<body class="bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 transition-colors duration-300">
+
+    <!-- Header Section -->
+    <header class="relative bg-white dark:bg-zinc-950 lg:px-0 px-4 py-4 z-40">
+        <div class="container mx-auto flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="select-none ">
+                <!-- Sparkle Sunburst Icon (Ascending Rays) -->
+                <img class="logo" src="./assets/images/logo.svg" fetchpriority="high" alt="logo" width="127"
+                    height="70">
+            </a>
+
+            <!-- Controls Pill and Dropdown Container -->
+            <div class="relative flex items-center justify-end">
+                <!-- Control Pill -->
+                <div id="controlPill"
+                    class="flex items-center bg-black/90 dark:bg-zinc-900 text-white rounded-full p-1 border border-white/10 dark:border-zinc-800 shadow-xl transition-all duration-300 min-w-50 h-10">
+                    <!-- Menu Toggle Button -->
+                    <button id="menuToggleBtn"
+                        class="flex items-center gap-2 ps-3 pe-8 py-2 hover:text-primary font-bold text-[14px] uppercase tracking-wider transition-all duration-200 cursor-pointer rounded-full grow-1"
+                        aria-expanded="false">
+                        <!-- Closed View: ☰ menu -->
+                        <span id="menuStateClosed" class="flex items-center gap-2">
+                            <svg width="15" height="14" viewBox="0 0 15 14" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M0 0H15V1.66667H0V0ZM0 5.83333H10V7.5H0V5.83333ZM0 11.6667H15V13.3333H0V11.6667Z"
+                                    fill="white" />
+                            </svg>
+                            <span class="leading-none select-none lowercase text-sm font-semibold">menu</span>
+                        </span>
+                        <!-- Open View: ✕ close -->
+                        <span id="menuStateOpen" class="flex items-center gap-2 hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                                stroke="currentColor" class="size-4 text-white">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                            <span class="leading-none select-none lowercase text-sm font-semibold">close</span>
+                        </span>
+                    </button>
+
+                    <!-- Theme Toggle Wrapper -->
+                    <div id="pillThemeWrapper"
+                        class="flex items-center justify-center transition-all duration-300 ease-in-out w-8 opacity-100 scale-100">
+                        <button id="themeToggleBtn"
+                            class="p-2 hover:text-primary transition duration-200 cursor-pointer rounded-full flex items-center justify-center"
+                            aria-label="Toggle theme">
+                            <!-- Sun Icon (visible in light mode, toggles dark mode) -->
+                            <svg class="size-4 block dark:hidden" viewBox="0 0 19 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.16667 14.1667C6.40524 14.1667 4.16667 11.9281 4.16667 9.16667C4.16667 6.40524 6.40524 4.16667 9.16667 4.16667C11.9281 4.16667 14.1667 6.40524 14.1667 9.16667C14.1667 11.9281 11.9281 14.1667 9.16667 14.1667ZM9.16667 12.5C11.0076 12.5 12.5 11.0076 12.5 9.16667C12.5 7.32572 11.0076 5.83333 9.16667 5.83333C7.32572 5.83333 5.83333 7.32572 5.83333 9.16667C5.83333 11.0076 7.32572 12.5 9.16667 12.5ZM8.33333 0H10V2.5H8.33333V0ZM8.33333 15.8333H10V18.3333H8.33333V15.8333ZM2.0956 3.27411L3.27411 2.0956L5.04188 3.86337L3.86337 5.04188L2.0956 3.27411ZM13.2914 14.47L14.47 13.2914L16.2378 15.0593L15.0593 16.2378L13.2914 14.47ZM15.0593 2.0956L16.2378 3.27411L14.47 5.04188L13.2914 3.86337L15.0593 2.0956ZM3.86337 13.2914L5.04188 14.47L3.27411 16.2378L2.0956 15.0593L3.86337 13.2914ZM18.3333 8.33333V10H15.8333V8.33333H18.3333ZM2.5 8.33333V10H0V8.33333H2.5Z"
+                                    fill="white" />
+                            </svg>
+                            <!-- Moon Icon (visible in dark mode, toggles light mode) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2"
+                                stroke="currentColor" class="w-[18px] h-[18px] hidden dark:block">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Search Button -->
+                    <button id="openSearchBtn"
+                        class="py-2 px-3 bg-white/10 dark:bg-zinc-800 hover:bg-zinc-750 dark:hover:bg-zinc-700 text-zinc-300 hover:text-primary rounded-full transition-all duration-200 flex items-center justify-center cursor-pointer"
+                        aria-label="Search">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                            stroke="currentColor" class="w-4 h-4">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.604 10.604z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Search Pill (Hidden by default, matches search layout) -->
+                <div id="searchPill"
+                    class="absolute right-0 flex items-center bg-black/90 dark:bg-zinc-800/90 p-1.5 rounded-full shadow-xl transition-all duration-300 opacity-0 scale-95 pointer-events-none w-full z-10 h-10">
+                    <div
+                        class="flex items-center bg-white/10 dark:bg-zinc-950 text-white rounded-full px-1 w-full gap-2 h-full">
+                        <!-- Search Icon -->
+                        <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.3592 12.1807L16.9281 15.7496L15.7496 16.9281L12.1807 13.3592C10.8974 14.3858 9.27 15 7.5 15C3.36 15 0 11.64 0 7.5C0 3.36 3.36 0 7.5 0C11.64 0 15 3.36 15 7.5C15 9.27 14.3858 10.8974 13.3592 12.1807ZM11.6873 11.5623C12.7063 10.5122 13.3333 9.07967 13.3333 7.5C13.3333 4.27708 10.7229 1.66667 7.5 1.66667C4.27708 1.66667 1.66667 4.27708 1.66667 7.5C1.66667 10.7229 4.27708 13.3333 7.5 13.3333C9.07967 13.3333 10.5122 12.7063 11.5623 11.6873L11.6873 11.5623Z"
+                                fill="white" />
+                        </svg>
+                        <!-- Text Input -->
+                        <input id="searchInput" type="text" placeholder="search stickers"
+                            class="bg-transparent text-white placeholder-zinc-400 text-sm font-normal focus:outline-none w-full lowercase">
+                        <!-- Close Search Icon Button -->
+                        <button id="closeSearchBtn"
+                            class="p-1 hover:text-primary text-zinc-400 hover:text-white transition duration-200 cursor-pointer rounded-full flex items-center justify-center"
+                            aria-label="Close search">
+                            <svg width="12" height="12" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.49411 7.67263L0 1.17851L1.17851 0L7.67261 6.49404L14.1667 0L15.3452 1.17851L8.85111 7.67263L15.3452 14.1666L14.1667 15.3452L7.67261 8.85112L1.17851 15.3452L0 14.1666L6.49411 7.67263Z"
+                                    fill="white" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dropdown Menu Card -->
+                <div id="dropdownMenu"
+                    class="absolute right-0 w-60 bg-[#F0F0F0] dark:bg-zinc-900 shadow-2xl rounded-4xl p-6 z-50 transition-all duration-300 ease-out origin-top-right opacity-0 top-12 pointer-events-none scale-95">
+
+                    <!-- Section: menu -->
+                    <div class="mb-6">
+                        <span
+                            class="text-black/50 dark:text-zinc-500 text-xs font-normal tracking-widest lowercase block mb-3.5 select-none">menu</span>
+                        <ul class="space-y-1">
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-lg text-black/80 dark:text-zinc-50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    stickers
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-lg text-black/80 dark:text-zinc-50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    about us
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-lg text-black/80 dark:text-zinc-50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    blog
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-lg text-black/80 dark:text-zinc-50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    faq's
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-lg text-black/80 dark:text-zinc-50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    contact us
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Thin separator line -->
+                    <div class="border-t border-black/10 dark:border-white/10 my-5"></div>
+
+                    <!-- Section: other -->
+                    <div class="mb-10">
+                        <span
+                            class="text-black/50 dark:text-zinc-500 text-xs font-normal tracking-widest lowercase block mb-3.5 select-none">other</span>
+                        <ul class="space-y-1.5">
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-sm text-black/80 dark:text-white/50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    policy
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-sm text-black/80 dark:text-white/50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    shipping
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-sm text-black/80 dark:text-white/50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    returns refunds
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    class="font-display font-medium text-sm text-black/80 dark:text-white/50 hover:text-primary dark:hover:text-primary transition-all duration-200 block py-0.5 lowercase hover:pl-1">
+                                    exchange
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Section: social -->
+                    <div>
+                        <span
+                            class="text-black/50 dark:text-white/50 text-xs font-normal tracking-widest lowercase block mb-2.5 select-none">social</span>
+                        <div class="flex items-center gap-4.5 text-[15px] font-bold text-zinc-800 dark:text-zinc-200">
+                            <a href="#"
+                                class="hover:text-primary dark:hover:text-primary transition-all duration-200 lowercase hover:scale-110">ig</a>
+                            <a href="#"
+                                class="hover:text-primary dark:hover:text-primary transition-all duration-200 lowercase hover:scale-110">fb</a>
+                            <a href="#"
+                                class="hover:text-primary dark:hover:text-primary transition-all duration-200 lowercase hover:scale-110">pins</a>
+                            <a href="#"
+                                class="hover:text-primary dark:hover:text-primary transition-all duration-200 lowercase hover:scale-110">tt</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Main Content Area: Scroll Container Track -->
+    <main>
+        <section
+            class="relative w-full overflow-hidden bg-secondary dark:bg-black text-primary font-medium text-xs tracking-[0.2em] py-3.5 border-b border-primary/10 select-none">
+            <div class="flex w-max animate-marquee whitespace-nowrap">
+                <!-- Segment 1 -->
+                <div class="flex items-center gap-8 px-4 uppercase">
+                    <span>Waterproof & UV Resistant</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Thick 3 mil sticker paper</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Ships In 2–3 Days</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Returns condition ~ 14 days </span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Laminated matte vinyl stickers</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                </div>
+                <!-- Segment 2 -->
+                <div class="flex items-center gap-8 px-4 uppercase">
+                    <span>Waterproof & UV Resistant</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Thick 3 mil sticker paper</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Ships In 2–3 Days</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Returns condition ~ 14 days </span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                    <span>Laminated matte vinyl stickers</span>
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M0 8.33333C4.60238 8.33333 8.33333 4.60238 8.33333 0H10C10 4.60238 13.731 8.33333 18.3333 8.33333V10C13.731 10 10 13.731 10 18.3333H8.33333C8.33333 13.731 4.60238 10 0 10V8.33333Z"
+                            fill="#FF6900" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+        <!-- Sticky Viewport Wrapper -->
+        <section id="hero-scroll-container"
+            class="relative w-full h-[180vh] bg-primary dark:bg-primary text-zinc-900 dark:text-zinc-100">
+            <div id="hero-sticky-viewport"
+                class="sticky top-0 w-full h-screen overflow-hidden flex items-center justify-center bg-cover bg-center transition-colors duration-300"
+                style="background-image: url(./assets/images/hero-section-bg.png);">
+
+                <!-- Hero Info Text Block (centered, reveals behind cards on scroll) -->
+                <div id="hero-text-block"
+                    class="space-y-8 text-center px-6 max-w-3xl opacity-0 scale-90 transition-all duration-300 ease-out z-10 pointer-events-none">
+                    <!-- Title -->
+                    <h1
+                        class="font-extrabold text-5xl lg:text-7xl tracking-tight leading-[0.95] text-black/85 dark:text-black/85 lowercase select-none">
+                        <span class="block">stick to what </span>
+                        <span class="inline-block font-handwriting block text-pink-500 font-normal relative pt-3 px-12">
+                            <img class="absolute left-0 top-5" src="./assets/images/heading-design.svg"
+                                alt="heading line" />
+                            you love.
+                        </span>
+                    </h1>
+                    <!-- Subtitle -->
+                    <p
+                        class="text-lg md:text-xl font-medium leading-relaxed text-black-800 dark:text-black select-none">
+                        premium vinyl stickers built to last 5+ years.<br />weatherproof, fade-proof, and way too good
+                        to
+                        keep to yourself.
+                    </p>
+                    <a href="#counter"
+                        class="px-6 py-4 bg-black/80 dark:bg-black/80 text-primary dark:text-zinc-950 font-extrabold rounded-full text-center hover:scale-[1.03] transition-all duration-300 shadow-xl shadow-zinc-950/15 dark:shadow-primary/10 inline-block pointer-events-auto">
+                        <svg width="11" height="17" viewBox="0 0 11 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6.13656 0.000116626L4.46997 0V13.4766L1.17851 10.1852L0 11.3637L5.30331 16.667L10.6066 11.3637L9.42806 10.1852L6.13664 13.4767L6.13656 0.000116626Z"
+                                fill="white" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Sticker Collage Cards (stacked in the center by default, fanning out on scroll) -->
+                <div id="collage-card-1" class="collage-card bg-amber-100 border-2 border-black/50 rounded-3xl z-6">
+                    <img class="w-full h-full object-contain" src="./assets/images/hero-collage/hufflepuff.webp"
+                        alt="Hufflepuff" fetchpriority="high" />
+                </div>
+                <div id="collage-card-2" class="collage-card bg-white border-2 border-black/50 rounded-3xl z-8">
+                    <img class="w-full h-full object-contain" src="./assets/images/hero-collage/ron-confused.webp"
+                        alt="ron-confused" fetchpriority="high" />
+                </div>
+                <div id="collage-card-3"
+                    class="collage-card bg-violet-100 border-2 border-black/50 rounded-3xl p-3 z-5">
+                    <img class="w-full h-full object-contain border border-black rounded-3xl"
+                        src="./assets/images/hero-collage/not-moody-just-a-cancer.webp" alt="not-moody-just-a-cancer"
+                        fetchpriority="high" />
+                </div>
+                <div id="collage-card-4" class="collage-card bg-teal-100 border-2 border-black/50 rounded-3xl"
+                    style="z-index: 8;">
+                    <img class="w-full h-full object-contain p-5"
+                        src="./assets/images/hero-collage/ive-got-this-blue.webp" alt="ive-got-this-blue"
+                        fetchpriority="high" />
+                </div>
+                <div id="collage-card-5" class="collage-card bg-rose-100 border-2 border-black/50 rounded-3xl z-8">
+                    <img class="w-full h-full object-contain p-3" src="./assets/images/hero-collage/strenght.webp"
+                        alt="strenght" fetchpriority="high" />
+                </div>
+                <div id="collage-card-6" class="collage-card bg-pink-100 border-2 border-black/50 rounded-3xl z-10">
+                    <img class="w-full h-full object-contain" src="./assets/images/hero-collage/louise-and-millie.webp"
+                        alt="louise-and-millie" fetchpriority="high" />
+                </div>
+                <div id="collage-card-7" class="collage-card bg-amber-100 border-2 border-black/50 rounded-3xl z-9">
+                    <img class="w-full h-full object-contain" src="./assets/images/hero-collage/sour-bitch.webp"
+                        alt="sour-bitch" fetchpriority="high" />
+                </div>
+                <div id="collage-card-8" class="collage-card bg-teal-100 border-2 border-black/50 rounded-3xl z-7">
+                    <img class="w-full h-full object-contain"
+                        src="./assets/images/hero-collage/unicorn-born-this-way.webp" alt="unicorn-born-this-way"
+                        fetchpriority="high" />
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Counter Section -->
+        <section id="counter" class="w-full bg-black/90 dark:bg-black/90">
+            <div class="container mx-auto">
+                <div class="grid grid-cols-2 lg:grid-cols-4">
+
+                    <!-- Column 1 -->
+                    <div
+                        class="flex flex-col items-center justify-center text-start p-6 md:p-8 border-r-2 border-b-2 lg:border-b-0 border-black/80 dark:border-white/10">
+                        <div class="flex flex-col items-start">
+                            <span class="text-4xl lg:text-5xl font-bold text-white mb-3 leading-none">109+</span>
+                            <span
+                                class="text-base md:text-lg lg:text-xl font-bold text-white/80 lowercase">designs</span>
+                            <span class="text-xs md:text-sm text-white/60 lowercase mt-1.5 leading-none">available right
+                                now</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div
+                        class="flex flex-col items-center justify-center text-start p-6 md:p-8 border-b-2 lg:border-b-0 lg:border-r-2 border-black/80 dark:border-white/10">
+                        <div class="flex flex-col items-start">
+                            <span class="text-4xl lg:text-5xl font-bold text-white mb-3 leading-none">35k+</span>
+                            <span class="text-base md:text-lg lg:text-xl font-bold text-white/80 lowercase">sticker
+                                nerds</span>
+                            <span class="text-xs md:text-sm text-white/60 lowercase mt-1.5 leading-none">and still
+                                counting</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div
+                        class="flex flex-col items-center justify-center text-start p-6 md:p-8 border-b-2 lg:border-b-0 border-r-2 border-black/80 dark:border-white/10">
+                        <div class="flex flex-col items-start">
+                            <span class="text-4xl lg:text-5xl font-bold text-white mb-3 leading-none">
+                                4.9<span class="text-white text-3xl md:text-4xl lg:text-5xl leading-none">★</span>
+                            </span>
+                            <span class="text-base md:text-lg lg:text-xl font-bold text-white/80 lowercase">rated</span>
+                            <span class="text-xs md:text-sm text-white/60 lowercase mt-1.5 leading-none">by real
+                                humans</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div class="flex flex-col items-center justify-center text-start p-6 md:p-8">
+                        <div class="flex flex-col items-start">
+                            <span class="text-4xl lg:text-5xl font-bold text-white mb-3 leading-none">3–5</span>
+                            <span class="text-base md:text-lg lg:text-xl font-bold text-white/80 lowercase">day
+                                shipping</span>
+                            <span class="text-xs md:text-sm text-white/60 lowercase mt-1.5 leading-none">straight to
+                                your
+                                door</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop By Vibe Section -->
+        <section
+            class="relative overflow-hidden w-full py-20 px-6 bg-zinc-50 dark:bg-black/90 transition-colors duration-300">
+            <img class="absolute top-40 -end-35 rotate-45" src="./assets/images/illustration/illustration-dots.svg"
+                alt="illustration dots" />
+            <div class="container mx-auto relative z-1">
+                <!-- Section Header -->
+                <div class="text-center mx-auto mb-14">
+                    <h2
+                        class="text-4xl sm:text-52 lg:text-56 font-bold text-black/80 dark:text-white lowercase select-none">
+                        shop by <span class="text-violet-600">vibe</span>
+                    </h2>
+                    <p id="vibe-section-desc"
+                        class="text-base md:text-lg font-medium text-black/70 dark:text-zinc-400 mt-4 select-none transition-opacity duration-300">
+                        high-quality vinyl stickers for every Potterhead — waterproof, vibrant, and built to live on
+                        your
+                        water bottle forever.
+                    </p>
+                </div>
+
+                <!-- Interactive Vibe Card -->
+                <div class="flex flex-col gap-8">
+                    <div
+                        class="group w-full bg-orange-400 hover:bg-orange-800 transition-all duration-500 rounded-4xl p-6 lg:p-10 flex flex-col-reverse lg:flex-row items-center justify-between lg:gap-12 gap-6 select-none shadow-xl dark:shadow-glow-orange">
+
+                        <!-- Card Left: Text content & interactive tags -->
+                        <div
+                            class="w-full lg:w-[55%] space-y-6 md:space-y-8 text-center lg:text-start vibe-content-fade">
+                            <div class="space-y-2 group-hover:lg:ps-8 transition-all duration-500">
+                                <h3
+                                    class="text-3xl sm:text-44 md:text-5xl font-bold text-black/80 group-hover:text-white/80 dark:text-white lowercase">
+                                    bob's burgers
+                                </h3>
+                                <p
+                                    class="text-base md:text-lg font-medium text-black/60 group-hover:text-white/60 dark:text-white/80 lowercase">
+                                    24 stickers - for the belcher loyalists only
+                                </p>
+                            </div>
+
+                            <!-- Stuck On tags container -->
+                            <div class="space-y-4">
+                                <span
+                                    class="text-base md:text-lg font-medium text-black/60 group-hover:text-white/60 dark:text-white/80 block">best
+                                    stuck on:</span>
+                                <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                                    <!-- Populated dynamically via JS -->
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">phone</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">laptop</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">notebook</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">guitar</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">guitar</span>
+                                </div>
+                            </div>
+
+                            <!-- Call To Action Button -->
+                            <div>
+                                <a href="#"
+                                    class="sm:w-auto w-full inline-flex justify-center items-center gap-3 px-3 sm:px-6 py-4 bg-black/80 text-white transition-all duration-300 rounded-full shadow-lg group-hover:bg-white/80 group-hover:text-black">
+                                    <span>explore all animal stickers</span>
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform duration-300"
+                                        fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card Right: Tilted floating frame showing cover photo -->
+                        <div class="w-full lg:w-[40%] flex justify-center lg:justify-end">
+                            <div
+                                class="bg-white dark:bg-zinc-900 p-2 group-hover:p-4 rounded-3xl transform transition-all duration-500 max-w-[320px] md:max-w-[400px]">
+                                <img class="w-full h-auto object-contain rounded-3xl"
+                                    src="./assets/images/collection/bob-burgers-cover.webp" alt="bob's burgers stickers"
+                                    loading="lazy" decoding="async" width="384" height="256" />
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div
+                        class="group w-full bg-pink-400 hover:bg-pink-800 transition-all duration-500 rounded-4xl p-6 lg:p-10 flex flex-col-reverse lg:flex-row items-center justify-between lg:gap-12 gap-6 select-none shadow-xl dark:shadow-glow-orange">
+
+                        <!-- Card Left: Text content & interactive tags -->
+                        <div
+                            class="w-full lg:w-[55%] space-y-6 md:space-y-8 text-center lg:text-start vibe-content-fade">
+                            <div class="space-y-2 group-hover:lg:ps-8 transition-all duration-500">
+                                <h3
+                                    class="text-3xl sm:text-44 md:text-5xl font-bold text-black/80 group-hover:text-white/80 dark:text-white lowercase">
+                                    Body Positive
+                                </h3>
+                                <p
+                                    class="text-base md:text-lg font-medium text-black/60 group-hover:text-white/60 dark:text-zinc-300/80 lowercase">
+                                    5 stickers - Love yourself, loudly, on everything
+                                </p>
+                            </div>
+
+                            <!-- Stuck On tags container -->
+                            <div class="space-y-4">
+                                <span
+                                    class="text-base md:text-lg font-medium text-black/60 group-hover:text-white/60 dark:text-white/80 block">best
+                                    stuck on:</span>
+                                <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                                    <!-- Populated dynamically via JS -->
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">Mirrors</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">Journals</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">Laptops</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">Water
+                                        Bottles</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">Bags</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">Phone
+                                        Cases</span>
+                                    <span
+                                        class="inline-block text-black/80 px-3 py-1 rounded-md text-xs border border-black/60 group-hover:text-white/60 dark:border-white/60 dark:text-white group-hover:border-white/60 transition-all duration-500">Planners</span>
+                                </div>
+                            </div>
+
+                            <!-- Call To Action Button -->
+                            <div>
+                                <a href="#"
+                                    class="sm:w-auto w-full inline-flex justify-center gap-3 px-3 sm:px-6 py-4 bg-black/80 text-white transition-all duration-300 rounded-full shadow-lg group-hover:bg-white/80 group-hover:text-black">
+                                    <span>explore all animal stickers</span>
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform duration-300"
+                                        fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card Right: Tilted floating frame showing cover photo -->
+                        <div class="w-full lg:w-[40%] flex justify-center lg:justify-end">
+                            <div
+                                class="bg-white dark:bg-zinc-900 p-2 group-hover:p-4 rounded-3xl transform transition-all duration-500 max-w-[320px] md:max-w-[400px]">
+                                <img class="w-full h-auto object-contain rounded-3xl"
+                                    src="./assets/images/collection/body-positive-cover.webp"
+                                    alt="bob's burgers stickers" loading="lazy" decoding="async" width="384"
+                                    height="256" />
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="relative w-full py-24 bg-black/90 overflow-hidden transition-colors duration-300">
+            <div class="container mx-auto md:p-0 px-6">
+                <!-- Sparkle Badge -->
+                <div class="flex justify-center mb-6">
+                    <div
+                        class="inline-flex items-center gap-1.5 px-3 py-1 bg-white/80 text-black text-xs font-medium rounded-md shadow-md select-none">
+                        <!-- Sparkle SVG (4-point star) -->
+                        <svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M10.8333 2.03125C11.9552 2.03125 12.8646 1.12182 12.8646 0H13.8021C13.8021 1.12182 14.7115 2.03125 15.8333 2.03125V2.96875C14.7115 2.96875 13.8021 3.87817 13.8021 5H12.8646C12.8646 3.87817 11.9552 2.96875 10.8333 2.96875V2.03125ZM0 7.5C2.76143 7.5 5 5.26142 5 2.5H6.66667C6.66667 5.26142 8.90525 7.5 11.6667 7.5V9.16667C8.90525 9.16667 6.66667 11.4052 6.66667 14.1667H5C5 11.4052 2.76143 9.16667 0 9.16667V7.5ZM13.5417 10C13.5417 11.4957 12.3291 12.7083 10.8333 12.7083V13.9583C12.3291 13.9583 13.5417 15.1709 13.5417 16.6667H14.7917C14.7917 15.1709 16.0042 13.9583 17.5 13.9583V12.7083C16.0042 12.7083 14.7917 11.4957 14.7917 10H13.5417Z"
+                                fill="black" />
+                        </svg>
+                        <span>fan favorites</span>
+                    </div>
+                </div>
+                <!-- Header Title and Description -->
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <h2
+                        class="text-4xl sm:text-52 md:text-56 font-bold text-white/80 leading-[1.1] select-none lowercase">
+                        what everyone's <br class="hidden md:inline"> <span class="text-primary/80">obsessing</span>
+                        over
+                    </h2>
+                    <p class="text-white/80 text-xl font-medium mt-4 select-none">
+                        our best-sellers don't stay in stock long — grab yours before they're gone.
+                    </p>
+                </div>
+
+            </div>
+            <!-- Slider Container with Side Arrows -->
+            <div class="relative group/slider">
+                <!-- Left Nav Arrow (Desktop only, visible on slider hover) -->
+                <button id="obsessing-prev"
+                    class="absolute left-2 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-black/10 hover:bg-black/80 hover:text-white flex items-center justify-center opacity-0 group-hover/slider:opacity-100 pointer-events-none group-hover/slider:pointer-events-auto transition-all duration-300 shadow-2xl cursor-pointer"
+                    aria-label="Previous stickers">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                    </svg>
+                </button>
+
+                <!-- Right Nav Arrow (Desktop only, visible on slider hover) -->
+                <button id="obsessing-next"
+                    class="absolute right-2 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 hover:bg-black/80 hover:text-white border border-white/20 hover:border-transparent flex items-center justify-center opacity-0 group-hover/slider:opacity-100 pointer-events-none group-hover/slider:pointer-events-auto transition-all duration-300 shadow-2xl cursor-pointer"
+                    aria-label="Next stickers">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                    </svg>
+                </button>
+
+                <!-- Draggable Scroll Track -->
+                <div id="obsessing-slider"
+                    class="obsessing-slider flex gap-8 overflow-x-auto scroll-pl-4 md:scroll-pl-8 snap-x snap-mandatory py-4 ps-10 select-none"
+                    style="scrollbar-width: none; -ms-overflow-style: none;">
+
+                    <!-- Card 1: Sassy Unicorn -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="sassy unicorn with attitude">
+                                sassy unicorn with attitude
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                                <span
+                                    class="px-2.5 py-1 bg-rose-500 text-white text-xs font-medium rounded-full leading-none select-none">
+                                    out of stock
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/sassy-unicorn-with-attitude-sticker.png"
+                                alt="sassy unicorn with attitude sticker" loading="lazy" decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    bestie</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="because your laptop deserves a best friend too. soft on the outside, stuck for life.">
+                                    because your laptop deserves a best friend too. soft on the outside, stuck for life.
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Gryffindor Round -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="gryffindor round sticker">
+                                gryffindor round sticker
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/gryffindor-round.png" alt="gryffindor round sticker"
+                                loading="lazy" decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    house</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="for the ones who jump first and think later. wear your house like a badge of honor.">
+                                    for the ones who jump first and think later. wear your house like a badge of honor.
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Slytherin -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="custom Slytherin Sticker!">
+                                custom Slytherin Sticker!
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                                <span
+                                    class="px-2.5 py-1 bg-orange-300 text-black/800 text-xs font-medium rounded-full leading-none select-none">
+                                    Low stock — don't sleep on it
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/slytherin.png" alt="slytherin" loading="lazy"
+                                decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    era</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="pure ambition, zero apologies. built for the ones who always find a way to win.">
+                                    pure ambition, zero apologies. built for the ones who always find a way to win.
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Fuck Bad Vibes -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="sassy unicorn with attitude">
+                                sassy unicorn with attitude
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/fuck-bad-vibes-green.png" alt="fuck-bad-vibes-green"
+                                loading="lazy" decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    bestie</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="because your laptop deserves a best friend too. soft on the outside...">
+                                    because your laptop deserves a best friend too. soft on the outsi...
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 1: Sassy Unicorn -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="sassy unicorn with attitude">
+                                sassy unicorn with attitude
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                                <span
+                                    class="px-2.5 py-1 bg-rose-500 text-white text-xs font-medium rounded-full leading-none select-none">
+                                    out of stock
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/sassy-unicorn-with-attitude-sticker.png"
+                                alt="sassy unicorn with attitude sticker" loading="lazy" decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    bestie</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="because your laptop deserves a best friend too. soft on the outside, stuck for life.">
+                                    because your laptop deserves a best friend too. soft on the outside, stuck for life.
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Gryffindor Round -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="gryffindor round sticker">
+                                gryffindor round sticker
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/gryffindor-round.png" alt="gryffindor round sticker"
+                                loading="lazy" decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    house</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="for the ones who jump first and think later. wear your house like a badge of honor.">
+                                    for the ones who jump first and think later. wear your house like a badge of honor.
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Slytherin -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="custom Slytherin Sticker!">
+                                custom Slytherin Sticker!
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                                <span
+                                    class="px-2.5 py-1 bg-orange-300 text-black/800 text-xs font-medium rounded-full leading-none select-none">
+                                    Low stock — don't sleep on it
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/slytherin.png" alt="slytherin" loading="lazy"
+                                decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    era</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="pure ambition, zero apologies. built for the ones who always find a way to win.">
+                                    pure ambition, zero apologies. built for the ones who always find a way to win.
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Fuck Bad Vibes -->
+                    <div
+                        class="obsessing-card snap-center shrink-0 w-[295px] sm:w-[350px] md:w-[380px] bg-white rounded-lg p-6 flex flex-col justify-between shadow-lg transition-all duration-500 group">
+                        <div>
+                            <h3 class="text-lg md:text-2xl font-bold tracking-tight text-black/80 truncate"
+                                title="sassy unicorn with attitude">
+                                sassy unicorn with attitude
+                            </h3>
+                            <div class="flex items-center gap-2.5 mt-2">
+                                <span class="text-lg md:text-2xl font-bold text-primary">$4.00</span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker Image -->
+                        <div
+                            class="h-[200px] md:h-[260px] w-full flex items-center justify-center my-6 relative overflow-hidden select-none pointer-events-none">
+                            <img class="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-90 group-hover:rotate-3"
+                                src="./assets/images/stickers/fuck-bad-vibes-green.png" alt="fuck-bad-vibes-green"
+                                loading="lazy" decoding="async" />
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="flex items-end justify-between gap-4">
+                            <div class="flex-1 min-w-0">
+                                <span
+                                    class="block text-lg md:text-xl font-semibold text-black-800 tracking-wider select-none">the
+                                    bestie</span>
+                                <p class="text-sm md:text-base text-black/50 line-clamp-2 select-none"
+                                    title="because your laptop deserves a best friend too. soft on the outside...">
+                                    because your laptop deserves a best friend too. soft on the outsi...
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0 pointer-events-auto">
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 hover:bg-primary text-white flex items-center justify-center transition-all duration-300 shadow-md cursor-pointer"
+                                    aria-label="Add to cart">
+                                    <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 4.16667H10C10 2.78596 8.88075 1.66667 7.5 1.66667C6.11925 1.66667 5 2.78596 5 4.16667ZM3.33333 4.16667C3.33333 1.86548 5.19882 0 7.5 0C9.80117 0 11.6667 1.86548 11.6667 4.16667H14.1667C14.6269 4.16667 15 4.53977 15 5V16.6667C15 17.1269 14.6269 17.5 14.1667 17.5H0.833333C0.3731 17.5 0 17.1269 0 16.6667V5C0 4.53977 0.3731 4.16667 0.833333 4.16667H3.33333ZM1.66667 5.83333V15.8333H13.3333V5.83333H1.66667ZM5 7.5C5 8.88075 6.11925 10 7.5 10C8.88075 10 10 8.88075 10 7.5H11.6667C11.6667 9.80117 9.80117 11.6667 7.5 11.6667C5.19882 11.6667 3.33333 9.80117 3.33333 7.5H5Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="w-12 h-10 rounded-full bg-black/80 group-hover:bg-primary text-white flex items-center justify-center transition-all duration-300 active:scale-95 shadow-md cursor-pointer"
+                                    aria-label="View sticker details">
+                                    <svg width="17" height="11" viewBox="0 0 17 11" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M0.000116626 6.13656L0 4.46997H13.4766L10.1852 1.17851L11.3637 0L16.667 5.30331L11.3637 10.6066L10.1852 9.42806L13.4767 6.13664L0.000116626 6.13656Z"
+                                            fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="relative w-full py-24 bg-primary overflow-hidden transition-colors duration-300">
+            <div class="container mx-auto">
+                <!-- Header Title and Description -->
+                <div class="relative text-center max-w-2xl mx-auto mb-10">
+                    <img class="absolute -left-20 top-[50%] -translate-y-[50%] hidden md:block"
+                        src="./assets/images/illustration/illustraion-3.svg" alt="illustration 2" loading="lazy"
+                        decoding="async" />
+                    <h2
+                        class="text-4xl sm:text-52 md:text-56 font-bold text-black/80 leading-[1.1] select-none lowercase">
+                        our ig is just pure<br />lore and vibes.
+                    </h2>
+                    <p
+                        class="inline-block bg-black/80 gap-3 text-white ps-3 pe-6 py-2 rounded-full text-sm mt-5 select-none">
+                        <span class="inline-block align-middle bg-white size-9 p-2 rounded-full"><img class=""
+                                src="./assets/images/instagram.svg" alt="instagram" loading="lazy"
+                                decoding="async" /></span>
+                        @seriouslydorkyllc
+                    </p>
+                    <img class="absolute top-[50%] -translate-y-[50%] -end-20 hidden md:block"
+                        src="./assets/images/illustration/illustraion-2.svg" alt="illustration 2" loading="lazy"
+                        decoding="async" />
+                </div>
+
+            </div>
+
+            <!-- Edge-to-edge Marquee Carousel -->
+            <div class="relative w-full overflow-hidden py-4 mt-6">
+                <!-- Left & Right Fade Overlay for premium blend look -->
+                <div
+                    class="absolute inset-y-0 left-0 w-16 md:w-32 bg-gradient-to-r from-primary to-transparent z-10 pointer-events-none">
+                </div>
+                <div
+                    class="absolute inset-y-0 right-0 w-16 md:w-32 bg-gradient-to-l from-primary to-transparent z-10 pointer-events-none">
+                </div>
+
+                <!-- Sliding Track -->
+                <div
+                    class="flex w-max animate-marquee hover:[animation-play-state:paused] pointer-events-auto select-none">
+                    <!-- Group 1 -->
+                    <div class="flex gap-10 pr-10">
+                        <!-- Post 53 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-lg overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-53.webp" alt="Instagram Post 53"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" class="w-6 h-6 invert"
+                                        loading="lazy" decoding="async" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 60 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-60.webp" alt="Instagram Post 60"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                                loading="lazy" decoding="async" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" class="w-6 h-6 invert"
+                                        loading="lazy" decoding="async" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 68 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-68.webp" alt="Instagram Post 68"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" loading="lazy"
+                                        decoding="async" class="w-6 h-6 invert" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 70 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-70.webp" alt="Instagram Post 70"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" loading="lazy"
+                                        decoding="async" class="w-6 h-6 invert" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 72 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/10 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-72.webp" alt="Instagram Post 72"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                                loading="lazy" decoding="async" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" class="w-6 h-6 invert"
+                                        loading="lazy" decoding="async" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 75 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-75.webp" alt="Instagram Post 75"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                                loading="lazy" decoding="async" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" class="w-6 h-6 invert"
+                                        loading="lazy" decoding="async" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Group 2 (Duplicate of Group 1 for seamless looping) -->
+                    <div class="flex gap-10 pr-10">
+                        <!-- Post 53 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-lg overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-53.webp" alt="Instagram Post 53"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" class="w-6 h-6 invert"
+                                        loading="lazy" decoding="async" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 60 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-60.webp" alt="Instagram Post 60"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" loading="lazy"
+                                        decoding="async" class="w-6 h-6 invert" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 68 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-68.webp" alt="Instagram Post 68"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" loading="lazy"
+                                        decoding="async" class="w-6 h-6 invert" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 70 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-70.webp" alt="Instagram Post 70"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" loading="lazy"
+                                        decoding="async" class="w-6 h-6 invert" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 72 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/10 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-72.webp" alt="Instagram Post 72"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" loading="lazy"
+                                        decoding="async" class="w-6 h-6 invert" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                        <!-- Post 75 -->
+                        <a href="#" target="_blank" rel="noopener noreferrer"
+                            class="relative group w-45 h-56 aspect-square flex-shrink-0 rounded-2xl overflow-hidden shadow-lg border border-black/80 transition-transform duration-300">
+                            <img src="./assets/images/instagram-carausel/post-75.webp" alt="Instagram Post 75"
+                                loading="lazy" decoding="async"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                            <div
+                                class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white p-4">
+                                <span
+                                    class="bg-white/10 backdrop-blur-md p-3 rounded-full mb-3 border border-white/20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">
+                                    <img src="./assets/images/instagram.svg" alt="Instagram" loading="lazy"
+                                        decoding="async" class="w-6 h-6 invert" />
+                                </span>
+                                <span class="text-sm font-semibold tracking-wide lowercase">view post</span>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="relative bg-primary pb-24 px-6 md:px-0">
+        <div class="container mx-auto flex flex-col lg:flex-row lg:justify-between gap-16 lg:gap-12">
+            <!-- Left Side: Subscription Form -->
+            <div class="flex-1 lg:max-w-md flex flex-col justify-between">
+                <div>
+                    <h2 class="font-bold text-4xl sm:text-52 lg:text-56 text-zinc-950">
+                        sub to the monthly chaos.
+                    </h2>
+                    <p class="mt-4 font-semibold text-xs sm:text-sm text-black/50">
+                        New drops, secret sales, and sticker inspo &mdash; straight to your inbox.<br
+                            class="hidden sm:inline" />No spam, just vibes.
+                    </p>
+                </div>
+
+                <!-- Subscription form -->
+                <form id="footer-subscribe-form"
+                    class="mt-8 relative flex items-center bg-white/30 hover:bg-white/35 focus-within:bg-white/30 rounded-full p-1.5 pl-6 border border-black/5 focus-within:ring-2 focus-within:ring-zinc-950 transition-all duration-300">
+                    <input type="email" id="subscribe-email" placeholder="email address" required
+                        class="w-full bg-transparent border-none text-zinc-950 placeholder:text-zinc-700/80 outline-none text-[15px] font-medium" />
+                    <button type="submit" id="subscribe-btn"
+                        class="bg-secondary hover:bg-black text-white rounded-full px-6 py-3 font-semibold text-[14px] flex items-center gap-2 cursor-pointer transition-all duration-200 flex-shrink-0">
+                        <span>lock it in!</span>
+                        <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+                        </svg>
+                    </button>
+                    <!-- Success Banner inside input (initially hidden) -->
+                    <div id="subscribe-success"
+                        class="absolute inset-y-1.5 inset-x-1.5 bg-zinc-950 text-white rounded-full px-6 flex items-center justify-between opacity-0 pointer-events-none transition-all duration-300">
+                        <span class="text-[14px] font-semibold lowercase tracking-wide">locked in! welcome to the chaos
+                            🚀</span>
+                        <button type="button" id="subscribe-success-close"
+                            class="text-zinc-400 hover:text-white p-1 cursor-pointer">
+                            <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Side: Links columns -->
+            <div class="flex-2 grid grid-cols-2 sm:grid-cols-4 gap-8 sm:gap-10 lg:gap-12 xl:gap-16">
+                <!-- Column 1: the basics -->
+                <div class="flex flex-col">
+                    <h3 class="font-semibold text-base text-black/50 mb-4">
+                        the basics
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">home</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">about
+                                us</a></li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">blog</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">faq's</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: vibes 1 -->
+                <div class="flex flex-col">
+                    <h3 class="font-semibold text-base text-black/50 mb-4">
+                        vibes
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">astrology</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">bob's
+                                burgers</a></li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">body
+                                positive</a></li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">express
+                                yourself</a></li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">harry
+                                potter</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: vibes 2 (no header, align top) -->
+                <div class="flex flex-col pt-0 sm:pt-[37px]">
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">latin
+                                vibes</a></li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">mental
+                                status</a></li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">space</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">tarot
+                                card</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: socials -->
+                <div class="flex flex-col">
+                    <h3 class="font-semibold text-base text-black/50 mb-4">
+                        socials
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">instagram</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">facebook</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">pinterest</a>
+                        </li>
+                        <li><a href="#"
+                                class="footer-link font-semibold text-lg text-black/80 hover:text-black block py-0.5">tiktok</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Link: custom.js -->
+    <script src="assets/js/custom.js" defer></script>
+</body>
+
+</html>

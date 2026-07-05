@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: "Rethink Sans", sans-serif;
+    --font-handwriting: "Damion", cursive;
+    --color-primary: #b1db0f;
+    --color-secondary: #1a1a1a;
+    --rounded-3xl: 20px;
+    --text-7xl: 64px;
+    --text-56: 56px;
+    --text-52: 52px;
+    --text-44: 44px;
+
+    --shadow-glow-orange: 0 0 50px -10px rgba(249, 115, 22, 0.4);
+    --shadow-glow-violet: 0 0 50px -10px rgba(139, 92, 246, 0.4);
+    --shadow-glow-pink: 0 0 50px -10px rgba(236, 72, 153, 0.4);
+
+    --animate-marquee: marquee 25s linear infinite;
+
+    @keyframes marquee {
+        0% {
+            transform: translateX(0%);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+}
+
+body {
+    font-family: var(--font-sans);
+    @apply antialiased transition-colors duration-300;
+}
+
+.logo {
+    transition: filter 0.3s ease-in-out;
+}
+
+.logo:hover {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(67%) saturate(1138%) hue-rotate(24deg) brightness(95%) contrast(93%);
+}
+
+.dark .logo {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(67%) saturate(1138%) hue-rotate(24deg) brightness(95%) contrast(93%);
+}
+
+@layer utilities {
+    .transition-smooth {
+        @apply transition-all duration-300 ease-in-out;
+    }
+}
+
+#controlPill.active::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    opacity: 0.5;
+}
+
+/* Collage Cards Base Styles */
+.collage-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) translate3d(var(--curr-dx, 0px), var(--curr-dy, 0px), 0) rotate(var(--curr-r, 0deg)) scale(var(--curr-s, 1));
+    will-change: transform;
+    user-select: none;
+    pointer-events: auto;
+    max-width: 90vw;
+    /* Prevent overflow on extra small mobile screens */
+    max-height: 80vh;
+}
+
+/* Specific sizing for each card using clamp() to scale cleanly on all screen sizes */
+#collage-card-1 {
+    width: clamp(140px, 14vw, 440px);
+    height: clamp(140px, 14vw, 440px);
+}
+
+#collage-card-2 {
+    width: clamp(110px, 8vw, 340px);
+    height: clamp(110px, 8vw, 340px);
+}
+
+#collage-card-3 {
+    width: clamp(140px, 24vw, 260px);
+    height: clamp(158px, 17.8vw, 496px);
+}
+
+#collage-card-4 {
+    width: clamp(130px, 10vw, 400px);
+    height: clamp(130px, 10vw, 400px);
+}
+
+#collage-card-5 {
+    width: clamp(130px, 11vw, 400px);
+    height: clamp(98px, 8vw, 300px);
+}
+
+#collage-card-6 {
+    width: clamp(135px, 12vw, 420px);
+    height: clamp(144px, 12.4vw, 448px);
+}
+
+#collage-card-7 {
+    width: clamp(150px, 10vw, 488px);
+    height: clamp(150px, 10vw, 488px);
+}
+
+#collage-card-8 {
+    width: clamp(135px, 13vw, 420px);
+    height: clamp(155px, 17vw, 480px);
+}
+
+/* Custom horizontal scrollbar hiding and cursor states for obsessing slider */
+.obsessing-slider {
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE/Edge */
+}
+
+.obsessing-slider::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari/Opera */
+}
+
+.obsessing-slider.grabbing {
+    cursor: grabbing !important;
+}
+
+.obsessing-slider.grabbing .obsessing-card {
+    cursor: grabbing !important;
+}
+
+/* Smooth active button transition scale */
+.obsessing-card button {
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Footer UI Custom Styles */
+.footer-link {
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.2s ease;
+    will-change: transform;
+}
+
+.footer-link:hover {
+    color: #000000;
+    transform: translateX(6px);
+}
+
+.footer-subscribe-input {
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
